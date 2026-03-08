@@ -1,0 +1,5 @@
+# Templates
+
+Layout templates cho pages (DashboardTemplate, AuthTemplate...)
+
+Xem ARCHITECTURE.md để biết thêm chi tiết về Atomic Design.

@@ -1,0 +1,14 @@
+# Composables
+
+Vue composables để tái sử dụng logic như useAuth, useFetch, useForm...
+
+Example:
+```typescript
+// useCounter.ts
+export const useCounter = () => {
+  const count = ref(0)
+  const increment = () => count.value++
+  const decrement = () => count.value--
+  return { count, increment, decrement }
+}
+```
